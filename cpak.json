@@ -4,7 +4,7 @@
   "name": "Cemu",
   "description": "Play Wii U games with an open source emulator.",
   "version": "2.6",
-  "image": "ghcr.io/containerpak/cemu@sha256:8a5f04650db52890dd33d5d89988cf2a884af73dc89d999b928ed9f522197a68",
+  "image": "ghcr.io/containerpak/cemu@sha256:e0eccedfcaf21c84a7091919a659634f9f36c93b03ec6a5007e8a2209aa6af9b",
   "binaries": [
     "/usr/bin/cemu"
   ],
